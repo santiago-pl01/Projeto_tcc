@@ -1,0 +1,9 @@
+{
+  "name": "Sistema_recomendacao",
+  "version": "1",
+  "description": "Este é um prototipo de um sistema de recomendação de conteudo, voltado para alunos do fundamental. Este projeto tem o objetivo apontar para as lacunas de conhecimento dos alunos, de forma individual, ajudando assim a compreender os ponto frageis de cada um e mostrar o caminho para a melhoria ",
+  "main": "index.js",
+  "author": "Paloma Santiago",
+  "license": "MIT",
+  "private": true
+}
